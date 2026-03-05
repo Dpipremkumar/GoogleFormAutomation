@@ -100,6 +100,7 @@ public class TestCases {
         Assert.assertTrue(text.contains("Thanks for your response"));
         Assert.assertTrue(text.contains("Submit another response"));
                     Thread.sleep(10000);
+                    
 
     }
 
