@@ -67,21 +67,23 @@ public class TestCases {
         long epochTime = Instant.now().getEpochSecond();
 
         // Long answer field
-        selenium.enterText("//textarea",
-                "I want to be the best QA Engineer! " + epochTime);
+        selenium.enterText("//textarea","I want to be the best QA Engineer! " + epochTime);
 
         // Experience
-        selenium.click("//span[text()='3 - 5']");
-
+        // selenium.click("//span[text()='3 - 5']");
+        selenium.validateAutomationTestingAllExpericenceRadiobutton("//span[@role='presentation']//span");
         // Skills
         selenium.click("//span[text()='Java']");
         selenium.click("//span[text()='Selenium']");
         selenium.click("//span[text()='TestNG']");
 
         // Dropdown
-        selenium.click("//span[text()='Choose']");
-        selenium.click("//div[@role='option']//span[text()='Mr']");
-
+            selenium.selectDropdownOption("Mr");
+            selenium.selectDropdownOption("Ms");
+            selenium.selectDropdownOption("Mrs");
+            selenium.selectDropdownOption("Dr");
+            selenium.selectDropdownOption("Rather not say");
+        
         // Date (7 days before today)
         LocalDate date = LocalDate.now().minusDays(7);
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("MM-dd-yyyy");
