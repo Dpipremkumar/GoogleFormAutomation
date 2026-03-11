@@ -101,9 +101,8 @@ public class TestCases {
         System.out.println("Displayed : "+ text);
         Assert.assertTrue(text.contains("Thanks for your response"));
         Assert.assertTrue(text.contains("Submit another response"));
-                    Thread.sleep(10000);
+        Thread.sleep(5000);
                     
-
     }
 
 
