@@ -93,7 +93,6 @@ public class TestCases {
         // Time
         selenium.enterText("//input[@aria-label='Hour']", "07");
         selenium.enterText("//input[@aria-label='Minute']", "30");
-            Thread.sleep(10000);
         // Submit
         selenium.click("//span[text()='Submit']");
 
@@ -101,7 +100,6 @@ public class TestCases {
         System.out.println("Displayed : "+ text);
         Assert.assertTrue(text.contains("Thanks for your response"));
         Assert.assertTrue(text.contains("Submit another response"));
-        Thread.sleep(5000);
                     
     }
 
