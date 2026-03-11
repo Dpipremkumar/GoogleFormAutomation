@@ -98,7 +98,7 @@ public class TestCases {
         selenium.click("//span[text()='Submit']");
 
         String text = selenium.getText("//div[@class='idZHHb']");
-
+        System.out.println("Displayed : "+ text);
         Assert.assertTrue(text.contains("Thanks for your response"));
         Assert.assertTrue(text.contains("Submit another response"));
                     Thread.sleep(10000);

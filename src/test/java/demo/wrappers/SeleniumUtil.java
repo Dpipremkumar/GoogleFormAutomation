@@ -24,7 +24,7 @@ public class SeleniumUtil {
 
         WebElement element = wait.until(
                 ExpectedConditions.elementToBeClickable(By.xpath(locator)) );
-
+        System.out.println("Click on this element : "+ element.getText());
         element.click();
     }
 
@@ -35,6 +35,7 @@ public class SeleniumUtil {
         );
 
         element.clear();
+        System.out.println("Enter test data"+ text);
         element.sendKeys(text);
     }
 
